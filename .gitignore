@@ -1,0 +1,6 @@
+/amnezia-proxy
+/bin/
+*.conf
+*.vpn
+config.json
+.DS_Store

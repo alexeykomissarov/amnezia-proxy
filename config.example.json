@@ -1,0 +1,6 @@
+{
+  "profile": "amnezia.conf",
+  "listen": "127.0.0.1:8080",
+  "dial_timeout": "20s",
+  "verbose": false
+}
